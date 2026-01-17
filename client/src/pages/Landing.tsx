@@ -172,7 +172,7 @@ export default function Landing() {
                   Sem controle, você perde eficiência, organização e crescimento.
                 </p>
                 <p className="text-white font-medium">
-                  Com o OSS Manager, você tem domínio total sobre:
+                  Com o AppBJJ, você tem domínio total sobre:
                 </p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {["Quem está treinando", "Quem está evoluindo", "Quem está presente", "Prontos para graduar"].map((item, i) => (
@@ -269,8 +269,8 @@ export default function Landing() {
       <footer className="py-12 border-t border-neutral-900">
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <div className="text-2xl font-bold tracking-tighter">
-              OSS<span className="text-yellow-500">MANAGER</span>
+            <div className="text-2xl font-bold tracking-tighter text-white">
+              App<span className="text-yellow-500">BJJ</span>
             </div>
             <div className="flex gap-8 text-neutral-500 font-medium">
               <Link href="#" className="hover:text-white transition-colors">Sobre</Link>
