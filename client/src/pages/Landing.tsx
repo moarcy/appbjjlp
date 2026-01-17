@@ -14,7 +14,7 @@ import {
   Trophy
 } from "lucide-react";
 import heroImage from "@assets/generated_images/bjj_training_mats_dramatic_lighting.png";
-import bjjStock1 from "@assets/stock_images/empty_brazilian_jiu__ad0c85a3.jpg";
+import bjjStock1 from "@assets/generated_images/cinematic_empty_bjj_tatami_mats.png";
 import bjjStock2 from "@assets/stock_images/bjj_professor_teache_76772a08.jpg";
 import bjjStock3 from "@assets/stock_images/group_of_martial_art_8e51c0f4.jpg";
 
