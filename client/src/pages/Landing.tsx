@@ -14,9 +14,9 @@ import {
   Trophy
 } from "lucide-react";
 import heroImage from "@assets/generated_images/bjj_training_mats_dramatic_lighting.png";
-import bjjStock1 from "@assets/stock_images/brazilian_jiu_jitsu__d2b12162.jpg";
-import bjjStock2 from "@assets/stock_images/brazilian_jiu_jitsu__58140ba9.jpg";
-import bjjStock3 from "@assets/stock_images/brazilian_jiu_jitsu__df4f51de.jpg";
+import bjjStock1 from "@assets/stock_images/modern_computer_tabl_0c3a7664.jpg";
+import bjjStock2 from "@assets/stock_images/bjj_professor_teache_76772a08.jpg";
+import bjjStock3 from "@assets/stock_images/group_of_martial_art_8e51c0f4.jpg";
 
 const features = [
   {
