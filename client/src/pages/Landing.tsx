@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 import heroImage from "@assets/generated_images/bjj_training_mats_dramatic_lighting.png";
 import bjjStock1 from "@assets/generated_images/cinematic_solid_light_gray_bjj_tatami_mats.png";
-import bjjStock2 from "@assets/stock_images/bjj_professor_teache_76772a08.jpg";
+import bjjStock2 from "@assets/generated_images/kids_bjj_class_training_on_mats.png";
 import bjjStock3 from "@assets/stock_images/group_of_martial_art_8e51c0f4.jpg";
 
 const features = [
