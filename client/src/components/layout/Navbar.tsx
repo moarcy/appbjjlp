@@ -20,10 +20,10 @@ export function Navbar() {
         ? "border-neutral-800 bg-neutral-950/80 backdrop-blur" 
         : "border-transparent bg-neutral-950"
     }`}>
-      <div className="container flex h-16 items-center justify-between">
-        <div className="flex items-center gap-2">
+      <div className="container mx-auto px-4 lg:px-8 flex h-16 items-center justify-between">
+        <div className="flex items-center">
           <Link href="/">
-            <a className="font-display text-2xl font-bold uppercase tracking-tighter text-white hover:text-yellow-500 transition-colors">
+            <a className="font-display text-2xl font-bold uppercase tracking-tighter text-white hover:text-yellow-500 transition-colors py-2">
               App<span className="text-yellow-500">BJJ</span>
             </a>
           </Link>
