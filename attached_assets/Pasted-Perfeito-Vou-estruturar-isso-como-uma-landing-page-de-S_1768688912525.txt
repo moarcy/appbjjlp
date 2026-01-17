@@ -1,0 +1,169 @@
+Perfeito. Vou estruturar isso como uma landing page de SaaS, inspirada no layout, hierarquia e tom visual da imagem que você enviou (dark, premium, cards bem definidos, foco em valor).
+Sem enrolação e com ênfase forte na metáfora do controle, como você pediu.
+
+🥋 Landing Page – Aplicativo de Gestão para Academias de Jiu-Jitsu
+1️⃣ Hero Section (Primeira dobra)
+Headline (principal)
+
+Tenha o controle da sua academia. Dentro e fora do tatame.
+
+Subheadline
+
+Assim como no jiu-jitsu, quem controla o ritmo da luta vence.
+Gerencie alunos, turmas, professores, graduações e presença na palma da mão, com simplicidade e precisão.
+
+CTA primário
+
+👉 Começar agora
+(ou: Testar gratuitamente)
+
+CTA secundário
+
+📱 Disponível para mobile
+
+Intenção: impacto emocional + metáfora direta com luta e controle.
+
+2️⃣ Cards de Valor (logo abaixo do Hero – inspirado no design da imagem)
+🧑‍🎓 Gestão de Alunos
+
+Cadastre, organize e acompanhe a evolução de cada aluno.
+Graduações, histórico e presença sempre atualizados.
+
+🥋 Turmas & Professores
+
+Crie turmas, vincule professores e mantenha a academia organizada sem planilhas ou papel.
+
+⏱ Chamadas em segundos
+
+Faça chamadas de presença com poucos toques.
+Mais tempo ensinando, menos tempo administrando.
+
+3️⃣ Seção Central – A Metáfora do Controle (ênfase máxima)
+Headline
+
+No jiu-jitsu, controle é tudo.
+Na sua academia, também.
+
+Texto
+
+Quem luta sabe: não basta força, é preciso controle.
+Controle do tempo, da posição, do ritmo.
+
+Administrar uma academia funciona da mesma forma.
+Sem controle, você perde eficiência, organização e crescimento.
+
+Com o [nome do app], você tem domínio total sobre:
+
+Quem está treinando
+
+Quem está evoluindo
+
+Quem está presente
+
+Quem está pronto para graduar
+
+Tudo isso, sem burocracia.
+
+4️⃣ Core Features (Pilares do Aplicativo)
+📊 Controle de Graduações
+
+Gerencie faixas, históricos e progressões com clareza e segurança.
+
+🧾 Registro de Presença
+
+Acompanhe frequência por aluno e por turma.
+Dados reais para decisões reais.
+
+🏫 Gestão da Academia
+
+Professores, turmas e alunos conectados em um único sistema.
+
+🔐 Tudo centralizado
+
+Nada de anotações perdidas ou informações espalhadas.
+
+5️⃣ Como Funciona (seção “How it works”, igual à referência)
+01 — Cadastre sua academia
+
+Configure sua escola, professores e turmas em poucos minutos.
+
+02 — Gerencie seus alunos
+
+Controle presença, graduação e histórico de treino facilmente.
+
+03 — Foque no que importa
+
+Menos administração.
+Mais tempo no tatame.
+
+6️⃣ Benefícios Diretos (foco em dor e solução)
+
+❌ Chega de papel e planilhas
+
+✅ Controle total pelo celular
+
+✅ Organização profissional da academia
+
+✅ Mais credibilidade para professores e alunos
+
+✅ Crescimento estruturado
+
+7️⃣ Call To Action Final
+Headline
+
+Sua academia merece o mesmo nível de controle que você tem no tatame.
+
+CTA
+
+👉 Começar agora
+🎯 Leve sua gestão para o próximo nível
+
+8️⃣ Footer (simples e premium)
+
+Sobre
+
+Funcionalidades
+
+Contato
+
+Termos & Privacidade
+
+🎨 Direção Visual (baseada na imagem enviada)
+
+Tema escuro (dark mode)
+
+Cards com bordas suaves
+
+Tipografia moderna e forte
+
+Destaques em dourado ou verde oliva (remetendo a faixa)
+
+Layout limpo, focado em leitura e autoridade
+
+🧠 Prompt para o Repli (Design + Landing Page)
+
+Use exatamente assim:
+
+Crie uma landing page SaaS premium para um aplicativo de gestão de academias de jiu-jitsu.
+
+Estilo visual:
+- Dark mode
+- Design moderno e minimalista
+- Cards com bordas arredondadas
+- Destaques sutis em dourado ou verde
+- Tipografia forte e profissional
+- Layout inspirado em plataformas de tecnologia premium
+
+Conteúdo da landing page:
+- Headline forte sobre controle e gestão, usando metáfora com jiu-jitsu
+- Subheadline focada em gestão de alunos, turmas, professores, graduações e chamadas
+- Seção de cards destacando:
+  - Gestão de alunos
+  - Gestão de turmas e professores
+  - Chamada de presença rápida
+- Seção central enfatizando a ideia de “controle é tudo”, comparando luta e gestão
+- Seção “Como funciona” em 3 passos
+- CTA final forte incentivando o uso do aplicativo
+
+Objetivo:
+Vender um aplicativo mobile para professores e donos de academias de jiu-jitsu, focando em praticidade, controle e profissionalismo.
