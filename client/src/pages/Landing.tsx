@@ -14,22 +14,25 @@ import {
   Trophy
 } from "lucide-react";
 import heroImage from "@assets/generated_images/bjj_training_mats_dramatic_lighting.png";
+import bjjStock1 from "@assets/stock_images/brazilian_jiu_jitsu__d2b12162.jpg";
+import bjjStock2 from "@assets/stock_images/brazilian_jiu_jitsu__58140ba9.jpg";
+import bjjStock3 from "@assets/stock_images/brazilian_jiu_jitsu__df4f51de.jpg";
 
 const features = [
   {
     icon: <Users className="h-6 w-6 text-yellow-500" />,
     title: "Gestão de Alunos",
-    description: "Cadastre, organize e acompanhe a evolução de cada aluno. Graduações, histórico e presença sempre atualizados."
+    description: "Cadastre, organize e acompanhe a evolução de cada aluno. Graduações, histórico e frequência sempre atualizados."
   },
   {
     icon: <Calendar className="h-6 w-6 text-yellow-500" />,
     title: "Turmas & Professores",
-    description: "Crie turmas, vincule professores e mantenha a academia organizada sem planilhas ou papel."
+    description: "Crie turmas, vincule professores e mantenha sua academia organizada — sem planilhas ou papel."
   },
   {
     icon: <Clock className="h-6 w-6 text-yellow-500" />,
     title: "Chamadas em segundos",
-    description: "Faça chamadas de presença com poucos toques. Mais tempo ensinando, menos tempo administrando."
+    description: "Registre presença com poucos toques. Mais tempo ensinando. Menos tempo administrando."
   }
 ];
 
@@ -100,12 +103,12 @@ export default function Landing() {
               Disponível para mobile
             </div>
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 bg-gradient-to-r from-white to-neutral-500 bg-clip-text text-transparent">
-              Tenha o controle da sua academia. <br />
+              Tenha o comando da sua academia. <br />
               <span className="text-white">Dentro e fora do tatame.</span>
             </h1>
             <p className="text-xl text-neutral-400 max-w-2xl mb-10 leading-relaxed">
-              Assim como no jiu-jitsu, quem controla o ritmo da luta vence. 
-              Gerencie alunos, turmas, professores, graduações e presença na palma da mão, com simplicidade e precisão.
+              Assim como no jiu-jitsu, quem dita o ritmo da luta está sempre um passo à frente. 
+              Gerencie alunos, turmas, professores, graduações e presença na palma da mão, com simplicidade, clareza e eficiência.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" className="h-14 px-8 bg-yellow-600 hover:bg-yellow-500 text-black font-bold text-lg rounded-xl">
@@ -159,23 +162,23 @@ export default function Landing() {
               viewport={{ once: true }}
             >
               <h2 className="text-4xl md:text-5xl font-bold mb-8">
-                No jiu-jitsu, controle é tudo. <br />
-                <span className="text-yellow-500">Na sua academia, também.</span>
+                No jiu-jitsu, quem domina a luta vence. <br />
+                <span className="text-yellow-500">Na sua academia, não é diferente.</span>
               </h2>
               <div className="space-y-6 text-lg text-neutral-400">
                 <p>
-                  Quem luta sabe: não basta força, é preciso controle. 
-                  Controle do tempo, da posição, do ritmo.
+                  Quem treina sabe: força sem estratégia não sustenta a luta. 
+                  É o domínio do tempo, da posição e do ritmo que define o resultado.
                 </p>
                 <p>
-                  Administrar uma academia funciona da mesma forma. 
-                  Sem controle, você perde eficiência, organização e crescimento.
+                  Gerir uma academia segue a mesma lógica. 
+                  Sem organização e visão, o crescimento trava.
                 </p>
                 <p className="text-white font-medium">
-                  Com o AppBJJ, você tem domínio total sobre:
+                  Com o AppBJJ, você tem uma visão clara de tudo que acontece no seu tatame:
                 </p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  {["Quem está treinando", "Quem está evoluindo", "Quem está presente", "Prontos para graduar"].map((item, i) => (
+                  {["Quem está treinando", "Quem está evoluindo", "Quem mantém frequência", "Prontos para graduar"].map((item, i) => (
                     <li key={i} className="flex items-center gap-3 text-neutral-300">
                       <CheckCircle2 className="h-5 w-5 text-yellow-500" />
                       {item}
@@ -200,19 +203,40 @@ export default function Landing() {
       {/* Como Funciona */}
       <section className="py-32">
         <div className="container mx-auto px-4 text-center mb-20">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">Como funciona</h2>
-          <p className="text-neutral-400 max-w-2xl mx-auto">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">Como funciona</h2>
+          <p className="text-neutral-400 max-w-2xl mx-auto text-lg">
             Em três passos simples, você profissionaliza a gestão do seu tatame.
           </p>
         </div>
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-            {steps.map((step, i) => (
+            {[
+              {
+                id: "01",
+                title: "Cadastre sua academia",
+                description: "Configure escola, professores e turmas em poucos minutos.",
+                img: bjjStock1
+              },
+              {
+                id: "02",
+                title: "Gerencie seus alunos",
+                description: "Acompanhe presença, graduação e histórico de treino com facilidade.",
+                img: bjjStock2
+              },
+              {
+                id: "03",
+                title: "Foque no que importa",
+                description: "Menos burocracia. Mais tempo no tatame.",
+                img: bjjStock3
+              }
+            ].map((step, i) => (
               <div key={i} className="relative group">
-                <div className="text-8xl font-black text-neutral-900 absolute -top-12 -left-4 z-0 group-hover:text-yellow-500/10 transition-colors">
-                  {step.id}
+                <div className="relative h-64 mb-8 overflow-hidden rounded-2xl border border-neutral-800">
+                  <img src={step.img} alt={step.title} className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 scale-105 group-hover:scale-100" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent opacity-60" />
+                  <div className="absolute top-4 left-4 text-4xl font-black text-white/20">{step.id}</div>
                 </div>
-                <div className="relative z-10 pt-4">
+                <div className="relative z-10">
                   <h3 className="text-2xl font-bold mb-4 text-white">{step.title}</h3>
                   <p className="text-neutral-400 text-lg leading-relaxed">{step.description}</p>
                 </div>
@@ -252,34 +276,34 @@ export default function Landing() {
       <section className="py-32 relative overflow-hidden">
         <div className="absolute inset-0 bg-yellow-600/10" />
         <div className="container relative z-10 mx-auto px-4 text-center">
-          <h2 className="text-4xl md:text-6xl font-bold mb-8 max-w-4xl mx-auto leading-tight">
-            Sua academia merece o mesmo nível de controle que você tem no tatame.
+          <h2 className="text-4xl md:text-6xl font-bold mb-8 max-w-4xl mx-auto leading-tight text-white">
+            Sua academia merece a mesma organização que você exige no treino.
           </h2>
           <Button size="lg" className="h-16 px-12 bg-yellow-600 hover:bg-yellow-500 text-black font-bold text-xl rounded-2xl shadow-2xl shadow-yellow-600/20">
             Começar agora
             <ChevronRight className="ml-2 h-6 w-6" />
           </Button>
-          <p className="mt-8 text-neutral-500 font-medium">
-            Leve sua gestão para o próximo nível
+          <p className="mt-8 text-neutral-400 text-lg font-medium">
+            Leve sua gestão para o próximo nível com o AppBJJ.
           </p>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="py-12 border-t border-neutral-900">
+      <footer className="py-16 border-t border-neutral-900 bg-neutral-950">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-8">
-            <div className="text-2xl font-bold tracking-tighter text-white">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-12">
+            <div className="text-3xl font-bold tracking-tighter text-white">
               App<span className="text-yellow-500">BJJ</span>
             </div>
-            <div className="flex gap-8 text-neutral-500 font-medium">
+            <div className="flex flex-wrap justify-center gap-8 md:gap-12 text-neutral-400 font-medium">
               <Link href="#" className="hover:text-white transition-colors">Sobre</Link>
               <Link href="#" className="hover:text-white transition-colors">Funcionalidades</Link>
               <Link href="#" className="hover:text-white transition-colors">Contato</Link>
               <Link href="#" className="hover:text-white transition-colors">Privacidade</Link>
             </div>
-            <div className="text-neutral-600 text-sm">
-              © 2026 OSS Manager. Todos os direitos reservados.
+            <div className="text-neutral-500 text-sm text-center md:text-right border-t md:border-t-0 border-neutral-900 pt-8 md:pt-0 w-full md:w-auto">
+              © 2026 AppBJJ. Todos os direitos reservados.
             </div>
           </div>
         </div>
