@@ -13,7 +13,7 @@ import {
   Smartphone,
   Trophy
 } from "lucide-react";
-import heroImage from "@assets/generated_images/minimalist_bjj_black_belt_athlete_portrait_corrected.png";
+import heroImage from "@assets/generated_images/corrected_bjj_black_belt_athlete_portrait_final.png";
 import bjjStock1 from "@assets/generated_images/cinematic_solid_light_gray_bjj_tatami_mats.png";
 import bjjStock2 from "@assets/generated_images/kids_bjj_class_training_on_mats.png";
 import bjjStock3 from "@assets/stock_images/group_of_martial_art_8e51c0f4.jpg";
