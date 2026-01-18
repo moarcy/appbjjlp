@@ -81,55 +81,45 @@ export default function Landing() {
   return (
     <div className="min-h-screen bg-neutral-950 text-neutral-100 selection:bg-yellow-500/30">
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden bg-neutral-950">
-        <div className="container relative z-10 mx-auto px-4 lg:px-8">
-          <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
-            <motion.div 
-              initial={{ opacity: 0, x: -30 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              className="max-w-2xl lg:w-1/2 z-10"
-            >
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-500/10 border border-yellow-500/20 text-yellow-500 text-sm font-medium mb-6">
-                <Smartphone className="h-4 w-4" />
-                Disponível para mobile
-              </div>
-              <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 bg-gradient-to-r from-white to-neutral-500 bg-clip-text text-transparent">
-                Tenha o comando da sua academia. <br />
-                <span className="text-white">Dentro e fora do tatame.</span>
-              </h1>
-              <p className="text-xl text-neutral-400 mb-10 leading-relaxed">
-                Assim como no jiu-jitsu, quem dita o ritmo da luta está sempre um passo à frente. 
-                Gerencie alunos, turmas, professores, graduações e presença na palma da mão, com simplicidade, clareza e eficiência.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="h-14 px-8 bg-yellow-600 hover:bg-yellow-500 text-black font-bold text-lg rounded-xl">
-                  Começar agora
-                  <ChevronRight className="ml-2 h-5 w-5" />
-                </Button>
-                <Button size="lg" variant="outline" className="h-14 px-8 border-neutral-800 hover:bg-neutral-900 text-white text-lg rounded-xl">
-                  Ver funcionalidades
-                </Button>
-              </div>
-            </motion.div>
+      <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img 
+            src={heroImage} 
+            alt="BJJ Academy" 
+            className="w-full h-full object-cover opacity-20 grayscale"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-neutral-950/50 via-neutral-950 to-neutral-950" />
+        </div>
 
-            <motion.div
-              initial={{ opacity: 0, scale: 0.9, x: 30 }}
-              animate={{ opacity: 1, scale: 1, x: 0 }}
-              transition={{ duration: 0.8, delay: 0.2 }}
-              className="lg:w-1/2 relative flex justify-end"
-            >
-              <div className="relative w-full max-w-[500px] aspect-square">
-                <div className="absolute inset-0 bg-yellow-500/10 blur-[100px] rounded-full -z-10" />
-                <img 
-                  src={heroImage} 
-                  alt="BJJ Black Belt" 
-                  className="w-full h-full object-contain relative z-10 drop-shadow-[0_0_50px_rgba(0,0,0,0.5)] opacity-95"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent z-20" />
-              </div>
-            </motion.div>
-          </div>
+        <div className="container relative z-10 mx-auto px-4">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="max-w-4xl"
+          >
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-yellow-500/10 border border-yellow-500/20 text-yellow-500 text-sm font-medium mb-6">
+              <Smartphone className="h-4 w-4" />
+              Disponível para mobile
+            </div>
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 bg-gradient-to-r from-white to-neutral-500 bg-clip-text text-transparent">
+              Tenha o comando da sua academia. <br />
+              <span className="text-white">Dentro e fora do tatame.</span>
+            </h1>
+            <p className="text-xl text-neutral-400 max-w-2xl mb-10 leading-relaxed">
+              Assim como no jiu-jitsu, quem dita o ritmo da luta está sempre um passo à frente. 
+              Gerencie alunos, turmas, professores, graduações e presença na palma da mão, com simplicidade, clareza e eficiência.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button size="lg" className="h-14 px-8 bg-yellow-600 hover:bg-yellow-500 text-black font-bold text-lg rounded-xl">
+                Começar agora
+                <ChevronRight className="ml-2 h-5 w-5" />
+              </Button>
+              <Button size="lg" variant="outline" className="h-14 px-8 border-neutral-800 hover:bg-neutral-900 text-lg rounded-xl">
+                Ver funcionalidades
+              </Button>
+            </div>
+          </motion.div>
         </div>
       </section>
 
