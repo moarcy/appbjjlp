@@ -13,7 +13,7 @@ import {
   Smartphone,
   Trophy
 } from "lucide-react";
-import heroImage from "@assets/generated_images/bjj_black_belt_athlete_professional_portrait.png";
+import heroImage from "@assets/generated_images/corrected_bjj_black_belt_athlete_portrait.png";
 import bjjStock1 from "@assets/generated_images/cinematic_solid_light_gray_bjj_tatami_mats.png";
 import bjjStock2 from "@assets/generated_images/kids_bjj_class_training_on_mats.png";
 import bjjStock3 from "@assets/stock_images/group_of_martial_art_8e51c0f4.jpg";
@@ -119,12 +119,12 @@ export default function Landing() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="lg:w-1/2 relative flex justify-end"
             >
-              <div className="relative w-full max-w-[600px] aspect-square">
-                <div className="absolute inset-0 bg-yellow-500/20 blur-[120px] rounded-full -z-10" />
+              <div className="relative w-full max-w-[500px] aspect-square">
+                <div className="absolute inset-0 bg-yellow-500/10 blur-[100px] rounded-full -z-10" />
                 <img 
                   src={heroImage} 
                   alt="BJJ Black Belt" 
-                  className="w-full h-full object-contain relative z-10 drop-shadow-[0_0_50px_rgba(0,0,0,0.5)] opacity-90"
+                  className="w-full h-full object-contain relative z-10 drop-shadow-[0_0_50px_rgba(0,0,0,0.5)] opacity-95"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent z-20" />
               </div>
